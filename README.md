@@ -1,9 +1,17 @@
+<div align="center">
+
 # 👋 Olá, eu sou o Fernando!
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-f3rcar--portfolio.vercel.app-100e19?style=for-the-badge&logo=vercel&logoColor=white)](https://f3rcar-portfolio.vercel.app/)
+
+</div>
 
 💻 Estudante de Engenharia de Software no ENIAC, com foco em desenvolvimento **back-end**  
 🚀 Busco vagas de estágio ou de desenvolvedor júnior em back-end
 
-Gosto de entender como as pessoas vão usar um sistema e transformar essas necessidades em APIs e regras de negócio. No meu estágio, por exemplo, trabalhei na busca por patrimônios históricos de Guarulhos e nos indicadores que a equipe da Prefeitura acompanha no painel administrativo
+Gosto de entender como as pessoas vão usar um sistema e transformar essas necessidades em APIs e regras de negócio. No meu estágio, por exemplo, trabalhei na busca por patrimônios históricos de Guarulhos e nos indicadores que a equipe da Prefeitura acompanha no painel administrativo.
+
+> 🌐 Veja mais sobre mim e meus projetos no **[meu portfólio](https://f3rcar-portfolio.vercel.app/)**.
 
 ## 🛠️ Tecnologias
 
@@ -38,7 +46,7 @@ Gosto de entender como as pessoas vão usar um sistema e transformar essas neces
 - Persistência de dados com Spring Data JPA e PostgreSQL
 - Testes de API e tratamento de erros
 
-# 🚀 Projetos
+## 🚀 Projetos
 
 ### Portal de patrimônios históricos de Guarulhos
 
@@ -75,10 +83,15 @@ Gosto de entender como as pessoas vão usar um sistema e transformar essas neces
 - **[Marev](https://github.com/F3rCar/Marev)** — Aplicativo Android em Kotlin e Firebase. Crianças de 5 a 10 anos exploram ilhas temáticas, resolvem desafios ambientais e completam um álbum de figurinhas.
 - **[Surfing Underwater](https://github.com/F3rCar/Surfing-Underwater)** — Meu primeiro projeto de TI, feito com dois amigos. Criamos um jogo em que uma lontra precisa escapar da poluição em três rios brasileiros. Conquistamos o **2º lugar na nossa categoria na FECEG 2024**. [Jogar no itch.io](https://fernando-cardoso.itch.io/surfing-underwater)
 
-
 ## 🎯 Objetivo
 
 Quero me especializar em **Java e Spring Boot** e participar de todas as etapas de desenvolvimento de uma API, desde a definição das regras de negócio até os testes e a manutenção em produção.
+
 ## 📫 Contato
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-100e19?style=flat-square&logo=vercel&logoColor=white)](https://f3rcar-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f3rcar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fernandin102021@gmail.com)
+
 - LinkedIn: www.linkedin.com/in/f3rcar
 - Email: fernandin102021@gmail.com
